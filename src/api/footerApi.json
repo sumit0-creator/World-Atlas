@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Gorakhpur"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "6322112022"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "st2.0@gmail.com"
+  }
+]
